@@ -1,0 +1,42 @@
+# Credentials and sensitive configuration
+.env
+.env.*
+!.env.example
+credential.py
+credentials.py
+credentials.json
+secrets.toml
+*.pem
+*.key
+
+# Python-generated files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Raw data and exported datasets
+data/
+*.csv
+*.parquet
+*.zip
+*.gz
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# macOS system files
+.DS_Store
+
+# Local VS Code settings
+.vscode/
