@@ -40,3 +40,19 @@ logs/
 
 # Local VS Code settings
 .vscode/
+
+# Cloud credentials and configuration
+.aws/
+.snowflake/
+connections.toml
+config.toml
+*.p8
+*.p12
+*.pfx
+
+# Additional raw data formats
+*.dsv
+*.dsv.gz
+
+# Local environment configuration
+.envrc
