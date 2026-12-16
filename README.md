@@ -37,7 +37,7 @@ The project aims to develop a scalable, automated, and reproducible data platfor
 
 - [x] Project initialization
 - [x] Initial business and technical requirements
-- [ ] Source data inventory and exploration
+- [x] Source data inventory and exploration
 - [ ] System architecture and environment setup
 - [ ] Cloud data ingestion
 - [ ] Data transformation and validation
